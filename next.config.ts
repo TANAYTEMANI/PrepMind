@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  serverExternalPackages: ["@mendable/firecrawl-js", "@tavily/core", "openai"],
 };
 
 export default nextConfig;
